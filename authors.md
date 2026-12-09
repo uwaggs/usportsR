@@ -22,13 +22,13 @@ Source:
 [`DESCRIPTION`](https://github.com/uwaggs/usportsR/blob/master/DESCRIPTION)
 
 Aucoin P, Phillips S, Chow M, Silva R, Awosoga D (2026). *usportsR:
-Access U SPORTS data*. R package version 1.0.0,
+Access U SPORTS Data*. R package version 1.1.0,
 <https://github.com/uwaggs/usportsR>.
 
     @Manual{,
-      title = {usportsR: Access U SPORTS data},
+      title = {usportsR: Access U SPORTS Data},
       author = {Pierre Aucoin and Shamar Phillips and Matthew Chow and Rithika Silva and David Awosoga},
       year = {2026},
-      note = {R package version 1.0.0},
+      note = {R package version 1.1.0},
       url = {https://github.com/uwaggs/usportsR},
     }
